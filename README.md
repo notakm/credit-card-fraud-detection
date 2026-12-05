@@ -53,5 +53,8 @@ streamlit run app/streamlit_app.py
 - Only 95 test frauds, so small metric differences may be noise.
 - Data is from 2013 and two days only. Fraud patterns change over time, so a real system would need monitoring and retraining.
 
+## Learning notes
+- [ML project checklist](docs/ML_CHECKLIST.md): the 11 questions this project followed, with pitfalls, for building a tabular ML project from scratch.
+
 ## Tech stack
 Python · pandas · scikit-learn · XGBoost · imbalanced-learn · SHAP · FastAPI · Streamlit · Docker
