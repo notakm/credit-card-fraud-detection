@@ -1,4 +1,4 @@
-# 💳 Credit Card Fraud Detection
+# Credit Card Fraud Detection
 
 End-to-end ML project: detect fraudulent card transactions in a highly imbalanced dataset (0.17% fraud), explain the predictions with SHAP, and serve the model through a FastAPI service and a Streamlit app, all containerised with Docker.
 
